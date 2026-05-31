@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+    <title> HAPPY BIRTHDAY BACHAAA! </title>
+</head>
+<body>
+        <h1> HAPPY BIRTHDAY BACHAAA! </h1>
+
+        <!-- AUDIO -->
+         <audio id="bgAudio" loop>
+            <source src="cute_happy_birthday.mp3" type="audio/mpeg">
+         </audio>
+         
+         <!-- BUTTON -->
+          <div class="audio-container">
+            <button class="audio-btn" id="audioToggle">🔇</button>
+          </div>
+    <div class="slider-container">
+        <div class="slide"><video src="happybirthday v1.mp4" type="video/mp4" muted autoplay loop></video></div>
+        <div class="slide"><video src="happybirthday v2.mp4" type="video/mp4" muted autoplay loop></video></div>
+        <div class="slide"><video src="happybirthday v3.mp4" type="video/mp4" muted autoplay loop></video></div>
+        <div class="slide"><video src="happybirthday v4.mp4" type="video/mp4" muted autoplay loop></video></div>
+
+        <!-- BUTTON -->
+         <button class="arrow left" onclick="changeSlide(-1)"><i class="fa-solid fa-chevron-left"></i></button>
+         <button class="arrow right" onclick="changeSlide(1)"><i class="fa-solid fa-chevron-right"></i></button>
+    </div>
+
+    <!-- Photos List -->
+
+    <div class="flip-container" id="flip-box">
+        <div class="flip-box-inner">
+            <div class="flip-box-front">
+                <div class="card-content"></div>
+                <p></p>
+                <button class="flip" onclick="flip()"> FLIP > </button>
+            </div>
+
+            <div class="flip-box-back">
+             <div class="box-img"></div>
+                <button class="flip" onclick="flip()"> FLIP > </button>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
